@@ -1,0 +1,162 @@
+==========================================================
+  MY PRACTICE SESSION: FIRST PUSH + FEATURE BRANCH
+  Folder: D:\GITHUB FULL COURSE
+==========================================================
+
+PART 1: START GIT AND PUSH MAIN
+----------------------------------------------------------
+
+1. Start Git in the folder
+
+      git init
+
+   Result: "Initialized empty Git repository"
+   Meaning: Git now tracks this folder.
+
+
+2. Connect the folder to the GitHub repository
+
+      git remote add origin <your-github-repository-URL>
+
+   "origin" is the short name for your GitHub repository.
+
+
+3. Check the connection
+
+      git remote -v
+
+   Result: origin shows your URL two times (fetch and push).
+   Meaning: the connection is correct.
+
+
+4. Rename the branch to main
+
+      git branch -m main
+
+   Meaning: your first branch is now called "main".
+
+
+5. Add the file
+
+      git add merge.text
+
+   Meaning: the file is ready to be saved (staged).
+
+
+6. Save the file with a message (commit)
+
+      git commit -m "github course merge"
+
+   Result: "1 file changed, 99 insertions(+)"
+   Meaning: the file is saved in Git history.
+
+
+7. Check the current branch
+
+      git branch
+
+   Result: * main
+   The star (*) shows the branch you are on.
+
+
+8. Push main to GitHub
+
+      git push -u origin main
+
+   Result: "[new branch] main -> main"
+   Meaning: your code is now on GitHub.
+   "-u" links your local main to origin/main, so next time
+   you can just type "git push".
+
+
+PART 2: MAKE A FEATURE BRANCH (alok)
+----------------------------------------------------------
+
+9. Create the new branch
+
+      git branch alok
+
+
+10. Move to the new branch
+
+      git switch alok
+
+   Result: "Switched to branch 'alok'"
+
+   TIP: You can do steps 9 and 10 in one command:
+
+      git switch -c alok
+
+
+11. Create a new file (PowerShell)
+
+      new-item "Example Write Command.text" -itemtype file
+
+   Result: an empty file is created.
+
+
+12. Add the file
+
+      git add "Example Write Command.text"
+
+   NOTE: Use quotes " " when the file name has spaces.
+
+
+13. Commit the file
+
+      git commit -m "Example Write Command"
+
+   Result: "1 file changed"
+
+
+14. Push the alok branch to GitHub
+
+      git push origin alok
+
+   Result: "[new branch] alok -> alok"
+   GitHub also shows a link to create a pull request.
+
+
+NEXT STEP: PULL REQUEST
+----------------------------------------------------------
+  1. Open the link GitHub gave you, or open the repository.
+  2. Click "Compare & pull request".
+  3. Base: main  |  Compare: alok
+  4. Click "Create pull request".
+  5. Click "Merge pull request".
+  6. In VS Code, run:
+
+      git switch main
+      git pull origin main
+
+
+IMPORTANT NOTES
+----------------------------------------------------------
+  - "git add" = choose the file.
+  - "git commit" = save the file in history.
+  - "git push" = send it to GitHub.
+  - Use quotes for file names that have spaces.
+  - Branch names are case sensitive on GitHub.
+    Use the same name every time: alok (not Alok).
+  - Use ".txt" for normal text files. You used ".text".
+    Both work, but ".txt" opens easily everywhere.
+
+
+QUICK SUMMARY OF YOUR COMMANDS
+----------------------------------------------------------
+  git init
+  git remote add origin <URL>
+  git remote -v
+  git branch -m main
+  git add merge.text
+  git commit -m "github course merge"
+  git branch
+  git push -u origin main
+  git branch alok
+  git switch alok
+  new-item "Example Write Command.text" -itemtype file
+  git add "Example Write Command.text"
+  git commit -m "Example Write Command"
+  git push origin alok
+
+==========================================================
