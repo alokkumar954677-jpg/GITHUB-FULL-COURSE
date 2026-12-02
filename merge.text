@@ -1,0 +1,99 @@
+==========================================================
+  GITHUB -> VS CODE -> PULL REQUEST -> PULL 
+==========================================================
+
+PLAN IN ONE LINE
+----------------
+New repo -> VS Code -> Connect -> Push main -> Make branch
+-> Write code -> Push branch -> Pull request -> Merge
+-> Update main
+
+
+STEP 1: CREATE A REPOSITORY ON GITHUB
+----------------------------------------------------------
+  1. Log in to GitHub.
+  2. Click "+" (top right) -> "New repository".
+  3. Type a name. Choose Public or Private.
+  4. Click "Create repository".
+
+
+STEP 2: OPEN VS CODE AND START GIT
+----------------------------------------------------------
+  Open your project folder in VS Code.
+  In the terminal, run:
+
+      git init
+
+
+STEP 3: CONNECT TO GITHUB
+----------------------------------------------------------
+  (Use your own repository link)
+
+      git remote add origin https://github.com/USERNAME/REPO-NAME.git
+
+
+STEP 4: PUSH THE MAIN BRANCH
+----------------------------------------------------------
+      git branch -M main
+      git add .
+      git commit -m "initial commit"
+      git push -u origin main
+
+
+STEP 5: MAKE A NEW BRANCH (Alok)
+----------------------------------------------------------
+  Create the branch:
+
+      git switch -c Alok
+
+  Write your code. Then save and push it:
+
+      git add .
+      git commit -m "update"
+      git push -u origin Alok
+
+
+STEP 6: MAKE A PULL REQUEST
+----------------------------------------------------------
+  1. Open your repository on GitHub.
+  2. Pull requests -> New pull request.
+  3. Base: main  |  Compare: Alok
+  4. Click "Create pull request".
+  5. Click "Merge pull request".
+
+
+STEP 7: UPDATE MAIN ON YOUR COMPUTER
+----------------------------------------------------------
+  # Go to the main branch
+  git switch main
+
+  # Get the latest merged code from GitHub
+  git pull origin main
+
+  # Check the status
+  git status
+
+  # See the commit history
+  git log --oneline --graph --all --decorate
+
+  Now your code is up to date and the PR is merged.
+
+
+
+
+
+COMMAND CHEAT SHEET
+----------------------------------------------------------
+  Start Git            git init
+  Connect to GitHub    git remote add origin URL
+  Add all files        git add .
+  Save changes         git commit -m "message"
+  Push main            git push -u origin main
+  Make a new branch    git switch -c Alok
+  Push the branch      git push -u origin Alok
+  Go to main           git switch main
+  Get latest code      git pull origin main
+  Check status         git status
+  See history          git log --oneline --graph --all --decorate
+
+==========================================================
