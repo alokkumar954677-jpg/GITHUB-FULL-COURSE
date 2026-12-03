@@ -1,0 +1,45 @@
+GIT CHEAT SHEET (commands used in First Repo Push)
+
+git init
+    Start a new Git repository in the folder.
+
+git branch -m main
+    Rename the current branch to main.
+
+git branch
+    List all branches. The * shows the current branch.
+
+git remote add origin <github-repo-url>
+    Connect the local repo to the GitHub repo.
+
+    Example: git remote add origin github url
+
+git remote -v
+    Show the remote URLs (fetch and push).
+
+git add <file>
+    Stage a file for the next commit.
+    Example: git add "first-repo-push-role.txt"
+
+git commit -m "message"
+    Save a local snapshot with a message.
+    Example: git commit -m "first-repo-push-role"
+
+git push -u origin main
+    Upload the commit to GitHub and set upstream.
+    After this, plain "git push" and "git pull" work on main.
+
+
+
+BASIC FLOW (with branch):
+
+1. git init
+2. git branch -m main
+3. git add <file>
+4. git commit -m "message"
+5. git remote add origin <github-repo-url>
+6. git push -u origin main
+
+
+
+c:\Users\alokk\Downloads\Git Cheat Sheet First Repo Push.pdf
